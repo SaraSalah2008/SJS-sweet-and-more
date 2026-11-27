@@ -1,61 +1,606 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تواصل معنا</title>
-    
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <link rel="stylesheet" href="contact.css">
+<head>
+    <!-- إعداد ترميز الصفحة لدعم اللغة العربية -->
+    <meta charset="UTF-8">
+
+    <!-- جعل الصفحة متجاوبة مع أحجام الشاشات المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <title>SJS - المشروبات</title>
+
+    <!-- ربط صفحة HTML بملف التنسيق CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <section class="contact-section">
-        <div class="container">
-            <span class="eyebrow">نحن هنا لخدمتكم</span>
-            <h1>تواصل معنا</h1>
-            <p class="subtitle">يسعدنا استقبال استفساراتكم وطلباتكم عبر القنوات التالية</p>
+    <!-- بداية الهيدر الذي يحتوي على الشعار وروابط التنقل والسلة -->
+    <header class="site-header" id="top">
 
-            <div class="contact-cards">
-                
-                <div class="card">
-                    <i class="fas fa-phone-alt"></i>
-                    <h3>اتصل بنا</h3>
-                    <p>متاحون يومياً للرد على استفساراتكم</p>
-                    <a href="tel:+970598071294" dir="ltr">+970 59 8071294</a>
-                </div>
+        <!-- شعار المتجر والعودة إلى الصفحة الرئيسية عند النقر عليه -->
+        <a class="brand" href="index.html">
 
-            
-                <div class="card">
-                    <i class="fas fa-envelope"></i>
-                    <h3>البريد الإلكتروني</h3>
-                    <p>راسلنا وسنرد عليك في أقرب وقت</p>
-                    <a href="mailto:SJSsweet@gmail.com">SJSsweet@gmail.com</a>
-                </div>
+            <!-- الأحرف الرئيسية للشعار -->
+            <span class="brand-mark">SJS</span>
 
-            
-                <div class="card">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <h3>موقعنا</h3>
-                    <p>نابلس، فلسطين</p>
-                    <a href="https://maps.google.com" target="_blank">عرض على الخريطة</a>
+            <!-- اسم المتجر وكلمة HANDMADE -->
+            <span class="brand-copy">
+                <strong>Sweet<i>&</i>More</strong>
+                <small>HANDMADE</small>
+            </span>
+
+        </a>
+
+        <!-- زر فتح قائمة التنقل في الجوال -->
+        <button class="menu-toggle"
+                aria-label="open menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- قائمة التنقل في المنتصف -->
+        <nav class="main-nav">
+            <a href="about.html">من نحن؟</a>
+            <a href="fixed.html">تثبيت الطلب</a>
+            <a href="index.html">الصفحة الرئيسية</a>
+            <a href="contact_us.html">تواصل معنا</a>
+        </nav>
+
+        <!-- أيقونة سلة المشتريات وعدد المنتجات على الطرف -->
+        <a class="cart-trigger" href="cart.html">
+            <span class="bag-icon">🛒</span>
+            <span>سلة المشتريات</span>
+            <b class="cart-count">0</b>
+        </a>
+
+    </header>
+    <!-- نهاية الهيدر -->
+
+
+    <!-- بداية المحتوى الرئيسي للصفحة -->
+    <main>
+
+        <!-- قسم المقدمة الذي يظهر عنوان صفحة المشروبات -->
+        <section class="intro-wrap">
+
+            <div class="intro-heading">
+
+                <!-- عبارة ترحيبية أعلى عنوان الصفحة -->
+                <h3>انتعاش في كل رشفة</h3>
+
+                <!-- العنوان الرئيسي لصفحة المشروبات -->
+                <h1>مشروباتنا</h1>
+
+                <!-- النص بداخله جافا سيكربت فقرة ترحيبية ستضيف -->
+                <p id="intro"></p>
+            </div>
+
+        </section>
+
+    </main>
+    <!-- نهاية المحتوى الرئيسي للمقدمة -->
+
+
+    <!-- بداية قسم عرض جميع المشروبات -->
+    <section class="drinks-section">
+
+        <!-- حاوية شبكة المشروبات التي ترتب البطاقات -->
+        <div class="drinks-grid">
+
+
+            <!-- ========================= -->
+            <!-- المشروب الأول -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الأول -->
+                <img src="image/مشروب1.jpeg" alt="مشروب">
+
+                <!-- معلومات المشروب من الاسم والوصف والأسعار -->
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>ميلك شيك الفراولة والتوت</h2>
+
+                    <!-- وصف المشروب ومكوناته -->
+                    <p>مزيج كريمي غني ومنعش من الفراولة الطازجة والتوت الأحمر، مغطى بطبقة من الكريمة المخفوقة وقطع الفواكه وأوراق النعناع.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-1" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-1" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-1" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى سلة المشتريات -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
                 </div>
             </div>
 
-            <!-- روابط التواصل الاجتماعي -->
-            <div class="social-links">
-                <a href="#" title="واتساب"><i class="fab fa-whatsapp"></i></a>
-                <a href="#" title="إنستغرام"><i class="fab fa-instagram"></i></a>
-                <a href="#" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+
+            <!-- ========================= -->
+            <!-- المشروب الثاني -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الثاني -->
+                <img src="image/مشروب2.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>موهيتو الليمون والنعناع</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>مشروب الانتعاش الكلاسيكي المحضر من شرائح الليمون الأخضر الطازج وأوراق النعناع المثلجة مع المياه الغازية الفوارة.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-2" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-2" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-2" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
             </div>
 
-            
-            <a href="index.html" class="back-home">العودة إلى الرئيسية</a>
+
+            <!-- ========================= -->
+            <!-- المشروب الثالث -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الثالث -->
+                <img src="image/مشروب3.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>موهيتو الباشن فروت</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>توليفة استوائية منعشة تجمع بين حموضة الباشن فروت وحلاوته الطبيعية مع شرائح الليمون والثلج المجروش.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-3" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-3" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-3" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب الرابع -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الرابع -->
+                <img src="image/مشروب4.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>ايس ماتشا لاتيه</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>شاي الماتشا الياباني الفاخر ممزوج بالحليب البارد والثلج، لمذاق ناعم ومتوازن يمنحك الطاقة والتركيز.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-4" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-4" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-4" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب الخامس -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الخامس -->
+                <img src="image/مشروب5.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>كابتشينو/فلات وايت</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>جرعة غنية من الإسبريسو المحمص بعناية مع حليب مبخر برغوة مخملية ناعمة ولمسة فنية (لاتيه آرت).</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-5" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-5" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-5" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب السادس -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب السادس -->
+                <img src="image/مشروب6.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>هوت شوكلت بالمارشملو والقرفة</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>شوكولاتة ساخنة كثيفة ودافئة، مزينة بقطع المارشميلو الذائبة، رشة كاكاو، وعود من القرفة العطرية.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-6" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-6" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-6" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب السابع -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب السابع -->
+                <img src="image/مشروب 7.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>عصير الجزر والبرتقال الطازج</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>عصير طبيعي 100% يجمع بين حلاوة الجزر الطازج وانتعاش البرتقال الغني بالفيتامينات.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-7" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-7" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-7" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب الثامن -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب الثامن -->
+                <img src="image/مشروب8.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>سموذي التوت الأزرق والجرانولا</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>سموذي التوت الأزرق الكثيف والمغذي، مزين بحبات التوت الطازجة والجرانولا المقرمشة.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-8" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-8" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-8" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب التاسع -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب التاسع -->
+                <img src="image/مشروب9.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>آيس كراميل ماكياتو</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>طبقات متناغمة من الحليب البارد والإسبريسو المثلج، مغطاة بالكريمة وصوص الكراميل.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-9" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-9" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-9" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- المشروب العاشر -->
+            <!-- ========================= -->
+
+            <div class="drink-card">
+
+                <!-- صورة المشروب العاشر -->
+                <img src="image/مشروب10.jpeg" alt="مشروب">
+
+                <div class="drink-info">
+
+                    <!-- اسم المشروب -->
+                    <h2>عصير البطيخ المثلج بالنعناع</h2>
+
+                    <!-- وصف المشروب -->
+                    <p>عصير البطيخ الأحمر الطبيعي والمثلج مع أوراق النعناع الطازجة.</p>
+
+                    <!-- اختيار حجم المشروب -->
+                    <div class="drink-sizes">
+
+                        <!-- الحجم الصغير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-10" value="Small" data-price="8">
+                            <span>Small - 8₪</span>
+                        </label>
+
+                        <!-- الحجم المتوسط -->
+                        <label class="size-option">
+                            <input type="radio" name="size-10" value="Medium" data-price="10">
+                            <span>Medium - 10₪</span>
+                        </label>
+
+                        <!-- الحجم الكبير -->
+                        <label class="size-option">
+                            <input type="radio" name="size-10" value="Large" data-price="12">
+                            <span>Large - 12₪</span>
+                        </label>
+
+                    </div>
+
+                    <!-- زر إضافة المشروب إلى السلة -->
+                    <button class="add-to-cart">
+                        <span>🛒</span>
+                        اضف الى سلة المشتريات
+                    </button>
+
+                </div>
+            </div>
+
+
         </div>
-    </section>
+        <!-- نهاية شبكة المشروبات -->
 
+    </section>
+    <!-- نهاية قسم المشروبات -->
+
+    <!-- بداية كود جافا سيكربت -->
+    <script src="script.js"></script>
 </body>
+
 </html>
