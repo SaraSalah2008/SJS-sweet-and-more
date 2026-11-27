@@ -1,162 +1,3 @@
-
-
-@media (max-width: 600px) {
-
-    .drinks-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .drinks-section {
-        width: 95%;
-    }
-
-}
-
-
-@media (max-width: 900px) {
-
-    .category-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .drinks-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .site-header {
-        padding: 0 15px;
-    }
-
-    .main-nav {
-        gap: 10px;
-    }
-
-}
-@media (max-width: 600px) {
-
-    
-    .site-header {
-        height: auto;
-        min-height: 68px;
-        padding: 12px;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    
-    .main-nav {
-        display: flex;
-        position: static;
-        width: 100%;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 0;
-        gap: 6px;
-        background: none;
-    }
-
-    .main-nav a {
-        font-size: 13px;
-        padding: 7px 9px;
-    }
-
-    
-    h1 {
-        font-size: 35px;
-    }
-
-    
-    .category-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .category-card {
-        width: 100%;
-    }
-
-
-    .drinks-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .drinks-section {
-        width: 95%;
-    }
-
-    .drink-card {
-        width: 100%;
-    }
-
-    .drink-card img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .drink-sizes {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .add-to-cart {
-        max-width: 100%;
-        font-size: 13px;
-        padding: 10px;
-    }
-
-}
-
-
-@media (max-width: 400px) {
-
-    .main-nav a {
-        font-size: 11px;
-        padding: 6px;
-    }
-
-    h1 {
-        font-size: 29px;
-    }
-
-    .drinks-grid {
-        gap: 15px;
-    }
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -164,13 +5,137 @@
 }
 
 body {
-    background-color: #fff8f2; 
+    background-color: pink; 
     color: #59404f;           
     font-family: 'Amiri', Georgia, serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     min-height: 100vh;
+}
+
+/* الهيدر الموحد */
+.site-header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 4%;
+    gap: 16px;
+    background: #fff8f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eadfe0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 202px;
+    text-decoration: none;
+    z-index: 2;
+}
+
+.brand-mark {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 31px;
+    letter-spacing: -4px;
+    color: #59404f;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-copy strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #3e303a;
+}
+
+.brand-copy i {
+    color: #b98b9a;
+}
+
+.brand-copy small {
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: #8c7d83;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: #59404f;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 auto;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #59404f;
+    font-size: 1.05rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #f7e1e5;
+    color: #b47d87;
+}
+
+.cart-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #59404f;
+    background-color: #fffdfb;
+    border: 1px solid #e8d9d7;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.cart-trigger:hover {
+    background-color: #b47d87;
+    color: #ffffff;
+    border-color: #b47d87;
+}
+
+.cart-count {
+    background-color: #f7e1e5;
+    color: #59404f;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.9rem;
 }
 
 .contact-section {
@@ -246,7 +211,6 @@ h1 {
     margin-bottom: 18px;
 }
 
-
 .card a {
     display: inline-block;
     text-decoration: none;
@@ -266,7 +230,6 @@ h1 {
     border-color: #b47d87;
     box-shadow: 0 4px 14px rgba(180, 125, 135, 0.35);
 }
-
 
 .social-links {
     display: flex;
@@ -297,7 +260,6 @@ h1 {
     box-shadow: 0 4px 14px rgba(180, 125, 135, 0.35);
 }
 
-
 .back-home {
     display: inline-block;
     text-decoration: none;
@@ -316,4 +278,61 @@ h1 {
     background-color: #b47d87;
     border-color: #b47d87;
     box-shadow: 0 4px 14px rgba(180, 125, 135, 0.35);
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        padding: 15px 20px;
+    }
+
+    .main-nav {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        height: auto;
+        min-height: 68px;
+        padding: 12px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .main-nav {
+        display: flex;
+        position: static;
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        gap: 6px;
+        background: none;
+        margin: 0;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+        padding: 7px 9px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 400px) {
+    .main-nav a {
+        font-size: 11px;
+        padding: 6px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
 }
