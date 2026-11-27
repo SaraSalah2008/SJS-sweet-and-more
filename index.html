@@ -1,215 +1,150 @@
 <!--تحديد نوع الصفحة وربط ملف التنسيق-->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SJS-sweet&more</title>
-   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <!--بداية محتوى الصفحة والشريط العلوي-->
 <body>
     <header class="site-header" id="top">
-        <!--شعار الموقع واسم المتجر--> 
-    <a class="brand" href="#top">
+        <!--شعار الموقع واسم المتجر-->
+        <a class="brand" href="#top">
+            <span class="brand-mark">SJS</span>
+            <span class="brand-copy">
+                <strong>Sweet<i>&</i>More</strong>
+                <small>HANDMADE</small>
+            </span>
+        </a>
 
-        <span class="brand-mark">SJS</span>
+        <!-- زر فتح قائمة التنقل في الجوال -->
+        <button class="menu-toggle"
+                aria-label="open menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
 
-        <span class="brand-copy">
-            <strong>Sweet<i>&</i>More</strong>
-            <small>HANDMADE</small>
-        </span>
-    </a>
-
-    <!-- زر فتح قائمة التنقل في الجوال -->
-    <button class="munu-toggle"
-            aria-label="open munu"
-            aria-expanded="false">
-<span></span>
-        <span></span>
-
-    </button>
-
-    <!-- قائمة التنقل بين اقسام وصفحات الموقع -->
-    <nav class="main-nav">
-     <a class="active" href="#top">الصفحة الرئيسية</a>
-            <a href="fixed.html">تثبيت الطلب</a>
+        <!-- قائمة التنقل بين أقسام وصفحات الموقع في الوسط -->
+        <nav class="main-nav">
             <a href="about.html">من نحن؟</a>
+            <a href="fixed.html">تثبيت الطلب</a>
+            <a class="active" href="#top">الصفحة الرئيسية</a>
+            <a href="contact_us.html">تواصل معنا</a>
+        </nav>
 
-    </nav>
-    <!--ايقونة سلة المشتريات وعدد المنتجات-->
-<a class="cart-trigger" href="cart.html">
-  <span class="bag-icon">🛒</span>
-  <span>سلة المشتريات</span>
-  <b class="cart-count">0</b>
-</a>
+        <!-- أيقونة سلة المشتريات وعدد المنتجات على الطرف -->
+        <a class="cart-trigger" href="cart.html">
+            <span class="bag-icon">🛒</span>
+            <span>سلة المشتريات</span>
+            <b class="cart-count">0</b>
+        </a>
     </header>
-<!--بداية المحتوى الرئيسي وقسم التشكيلات-->
+
+    <!--بداية المحتوى الرئيسي وقسم التشكيلات-->
     <main>
-        
-<section class="intro-wrap" id="collections">
+        <section class="intro-wrap" id="collections">
 
-    <!-- Section Heading -->
-    <div class="intro-heading">
-
-        
-          <h3><strong> عالم من المتع الصغيرة</strong></h3>
-       <!--عرض صورة شعار المتجر في الصفحة الرئيسية-->
-   <img
+            <!-- Section Heading -->
+            <div class="intro-heading">
+                <h3><strong>عالم من المتع الصغيرة</strong></h3>
+                <!--عرض صورة شعار المتجر في الصفحة الرئيسية-->
+                <img
                     src="image/logoSJS.jpeg"
                     alt="شعار SJS Sweet and More"
                     class="hero-logo"
                 >
                 <!--عناوين الصفحة الرئيسية-->
-        <h1>
-            حلويات مختارة بعناية
-        </h1>
+                <h1>
+                    حلويات مختارة بعناية
+                </h1>
 
-        <h2>
-           <strong>للحظات حلوة تستحق التذوق</strong>
-        </h2>
+                <h2>
+                    <strong>للحظات حلوة تستحق التذوق</strong>
+                </h2>
+            </div>
 
-    </div>
-    
+         
+            <!-- عنوان قسم المنتجات -->
+            <div class="products-title">
+                <h2>منتجاتنا</h2>
+            </div>
 
-    <!-- رابط الانتقال إلى صفحة التواصل معنا -->
-    <a href="contact.html" class="contact-donut">
-        تواصل معنا
+            <!-- بداية قسم بطاقات التصنيفات الثلاثة -->
+            <div class="category-grid">
 
-    </a>
-<!-- عنوان قسم المنتجات -->
-<div class="products-title">
-    <h2>منتجاتنا</h2>
-</div>
+                <!-- البطاقة الأولى: الحلويات الشرقية -->
+                <a href="#collections" class="category-card eastern">
+                    <img
+                        src="image/حلويات شرقيه.jpeg"
+                        alt="Eastern Sweets">
+                    <span class="category-overlay"></span>
+                    <span class="category-content">
+                        <p>نكهات اصيلة</p>
+                        <strong>
+                            حلويات<br>
+                            شرقية
+                        </strong>
+                        <span class="text-link">
+                            Explore the collection
+                            <b>↗️</b>
+                        </span>
+                    </span>
+                    <span class="category-number">01</span>
+                </a>
 
-    <!-- بداية قسم بطاقات التصنيفات الثلاثة -->
-    <div class="category-grid">
+                <!-- البطاقة الثانية: الحلويات الغربية -->
+                <a href="#collections" class="category-card western">
+                    <img
+                        src="image/حلويات غربية.jpeg"
+                        alt="western Sweet">
+                    <span class="category-overlay"></span>
+                    <span class="category-content">
+                        <p>مخبوزة لترسم الابتسامة</p>
+                        <strong>
+                            حلويات<br>
+                            غربية
+                        </strong>
+                        <span class="text-link">
+                            Explore the collection
+                            <b>↗️</b>
+                        </span>
+                    </span>
+                    <span class="category-number">02</span>
+                </a>
 
-        <!-- البطاقة الأولى: الحلويات الشرقية -->
-        <a href="#collections" class="category-card eastern">
+                <!-- البطاقة الثالثة: المشروبات -->
+                <a href="drinks.html" class="category-card drinks">
+                    <img
+                        src="image/مشروبات.jpeg"
+                        alt="Drinks">
+                    <span class="category-overlay"></span>
+                    <span class="category-content">
+                        <p>اختيارات منعشة</p>
+                        <strong>
+                            المشروبات
+                        </strong>
+                        <span class="text-link">
+                            Explore the collection
+                            <b>↗️</b>
+                        </span>
+                    </span>
+                    <span class="category-number">03</span>
+                </a>
 
-            <!-- صورة الحلويات الشرقية -->
-            <img
-                src="image/حلويات شرقيه.jpeg"
-                alt="Eastern Sweets">
+            </div>
+            <!-- نهاية قسم بطاقات التصنيفات -->
 
-            <!-- طبقة شفافة فوق الصورة لتحسين ظهور النص -->
-            <span class="category-overlay"></span>
+        </section>
+    </main>
 
-            <!-- محتوى البطاقة: الوصف واسم التصنيف والرابط -->
-            <span class="category-content">
+    <!-- بداية تذييل الصفحة -->
+    <footer>
+        <p class="footer-logo">SJS</p>
+    </footer>
 
-                <!-- وصف قصير للتصنيف -->
-                <p>نكهات اصيلة</p>
-
-                <!-- اسم التصنيف -->
-                <strong>
-                    حلويات<br>
-                    شرقية
-                </strong>
-
-                <!-- نص استكشاف المجموعة مع السهم -->
-                <span class="text-link">
-                    Explore the collection
-                    <b>↗️</b>
-                </span>
-
-            </span>
-
-            <!-- رقم البطاقة -->
-            <span class="category-number">01</span>
-
-        </a>
-
-        <!-- البطاقة الثانية: الحلويات الغربية -->
-        <a href="#collections" class="category-card western">
-
-            <!-- صورة الحلويات الغربية -->
-            <img
-                src="image/حلويات غربية.jpeg"
-                alt="western Sweet">
-
-            <!-- طبقة شفافة فوق الصورة -->
-            <span class="category-overlay"></span>
-
-            <!-- محتوى البطاقة -->
-            <span class="category-content">
-
-                <!-- وصف قصير للتصنيف -->
-                <p>مخبوزة لترسم الابتسامة</p>
-
-                <!-- اسم التصنيف -->
-                <strong>
-                    حلويات<br>
-                    غربية
-                </strong>
-
-                <!-- نص استكشاف المجموعة مع السهم -->
-                <span class="text-link">
-                    Explore the collection
-                    <b>↗️</b>
-                </span>
-
-            </span>
-
-            <!-- رقم البطاقة -->
-            <span class="category-number">02</span>
-
-        </a>
-
-        <!-- البطاقة الثالثة: المشروبات -->
-        <a href="drinks.html" class="category-card drinks">
-
-            <!-- صورة المشروبات -->
-            <img
-                src="image/مشروبات.jpeg"
-                alt="Drinks">
-
-            <!-- طبقة شفافة فوق الصورة -->
-            <span class="category-overlay"></span>
-
-            <!-- محتوى البطاقة -->
-            <span class="category-content">
-
-                <!-- وصف قصير للتصنيف -->
-                <p>اختيارات منعشة</p>
-
-                <!-- اسم التصنيف -->
-                <strong>
-                    المشروبات
-                </strong>
-
-                <!-- نص استكشاف المجموعة مع السهم -->
-                <span class="text-link">
-                    Explore the collection
-                    <b>↗️</b>
-                </span>
-
-            </span>
-
-            <!-- رقم البطاقة -->
-            <span class="category-number">03</span>
-
-        </a>
-
-    <!-- نهاية قسم بطاقات التصنيفات -->
-    </div>
-
-<!-- نهاية القسم الرئيسي الخاص بالتصنيفات -->
-</section>
-
-<!-- نهاية المحتوى الرئيسي للصفحة -->
-</main>
-<!-- بداية تذييل الصفحة -->
-<footer>
-
-    <!-- اسم الموقع في أسفل الصفحة -->
-    <p class="footer-logo">SJS</p>
-
-</footer>
-<!-- نهاية تذييل الصفحة -->
- <script src="index.js"></script>
-</body>
-<!-- نهاية محتوى صفحة HTML -->
+    <script src="index.js"></script>
 </body>
 </html>
