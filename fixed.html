@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,16 +8,34 @@
 </head>
 <body>
 
-    <header class="header">
-        <div class="logo">
-            <span class="big">SJS</span>
-            <span class="small">
+    <header class="site-header" id="top">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">SJS</span>
+            <span class="brand-copy">
                 <strong>Sweet<i>&</i>More</strong>
                 <small>HANDMADE</small>
             </span>
-        </div>
+        </a>
 
-        <a href="index.html" class="home">الصفحة الرئيسية</a>
+        <button class="menu-toggle"
+                aria-label="open menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav">
+            <a href="about.html">من نحن؟</a>
+            <a href="fixed.html" class="active">تثبيت الطلب</a>
+            <a href="index.html">الصفحة الرئيسية</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+
+        <a class="cart-trigger" href="cart.html">
+            <span class="bag-icon">🛒</span>
+            <span>سلة المشتريات</span>
+            <b class="cart-count">0</b>
+        </a>
     </header>
 
     <main class="checkout-page">
