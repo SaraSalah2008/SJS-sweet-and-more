@@ -4,38 +4,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SJS - سلة المشتريات</title>
-    <link rel="stylesheet" href="style.css">
+    <title>سلة المشتريات - SJS Sweet & More</title>
+    <link rel="stylesheet" href="cart.css">
 </head>
 
-<body>
+<body class="cart-body">
 
-<header>
-    <h1>SJS - سلة المشتريات</h1>
-    <p>مراجعة المشروبات المختارة</p>
-    <a href="drinks.html">⬅️ العودة إلى قائمة المشروبات</a>
-</header>
+    <header class="site-header" id="top">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">SJS</span>
+            <span class="brand-copy">
+                <strong>Sweet<i>&</i>More</strong>
+                <small>HANDMADE</small>
+            </span>
+        </a>
 
-<main class="cart-page">
-    <h2>🛒 محتويات السلة</h2>
+        <button class="menu-toggle"
+                aria-label="open menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
 
-    <div id="cart-items-container"></div>
+        <nav class="main-nav">
+            <a href="about.html">من نحن؟</a>
+            <a href="fixed.html">تثبيت الطلب</a>
+            <a href="index.html">الصفحة الرئيسية</a>
+            <a href="contact_us.html">تواصل معنا</a>
+        </nav>
+    </header>
 
-    <div class="cart-summary">
-        <div class="total-box">
-            <span>المجموع الكلي:</span>
-            <strong id="cart-total">0 شيكل</strong>
-        </div>
-        <button class="clear-cart-btn" onclick="clearCart()">إفراغ السلة</button>
-    </div>
-</main>
+    <main class="cart-page">
+        <h1 class="cart-main-title">سلة المشتريات</h1>
+        <p class="cart-subtitle">مراجعة المشروبات المختارة</p>
 
-<footer>
-    <p>SJS - All Rights Reserved © 2026</p>
-    <p>SJS - جميع الحقوق محفوظة</p>
-</footer>
+        <section class="cart-box">
+            <h2 class="cart-section-title">محتويات السلة</h2>
 
-<script src="cart.js"></script>
+            <div id="cart-items-container"></div>
+
+            <div class="cart-summary">
+                <div class="total-box">
+                    <span>المجموع الكلي:</span>
+                    <strong id="cart-total">0 شيكل</strong>
+                </div>
+
+                <div class="cart-actions">
+                    <button type="button" class="clear-cart-btn" onclick="clearCart()">إفراغ السلة</button>
+                    <a href="fixed.html" class="checkout-link-btn">متابعة لتثبيت الطلب</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cart-footer">
+        <p>SJS Sweet & More - All Rights Reserved © 2026</p>
+        <p>SJS - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="cart.js"></script>
 
 </body>
 </html>
