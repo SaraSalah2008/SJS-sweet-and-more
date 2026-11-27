@@ -925,7 +925,7 @@ footer {
 }
 
 /* تنسيق دائرة تواصل معنا */
-.contact-donut {
+.contact_us-donut {
     /* تحديد عرض الدائرة */
     width: 200px;
 
@@ -974,7 +974,7 @@ footer {
 }
 
 /* إضافة تأثير عند تمرير الماوس فوق دائرة التواصل */
-.contact-donut:hover {
+.contact_us-donut:hover {
     /* تدوير الدائرة وتكبيرها قليلًا */
     transform: rotate(12deg) scale(1.1);
 
