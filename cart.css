@@ -1,69 +1,269 @@
+* {
+    box-sizing: border-box;
+}
 
-body {
-    direction: rtl; 
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f9f6f7;
-    color: #333;
+body,
+.cart-body {
+    background-color: pink;
+    color: saddlebrown;
+    font-family: Amiri, serif;
     margin: 0;
-    padding: 20px;
-}
-
-
-nav, header ul {
-    display: flex; 
-    gap: 20px; 
-    list-style: none;
     padding: 0;
-    align-items: center;
 }
 
-
-.products-container { 
+/* =========================================
+   الهيدر الموحد والشعار
+   ========================================= */
+.site-header {
+    width: 100%;
+    height: 100px;
     display: flex;
-    flex-wrap: wrap; 
-    gap: 20px; 
-    justify-content: flex-start; 
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 4%;
+    gap: 16px;
+    background: #fff8f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eadfe0;
 }
 
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 202px;
+    text-decoration: none;
+}
 
-.product-card { 
-    background-color: #ffffff;
-    border: 1px solid #e0d4d8;
-    border-radius: 12px;
-    padding: 15px;
-    width: 280px; 
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+.brand-mark {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 31px;
+    letter-spacing: -4px;
+    color: #59404f;
+}
+
+.brand-copy {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 3px;
 }
 
-
-.product-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
+.brand-copy strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #3e303a;
 }
 
+.brand-copy i {
+    color: #b98b9a;
+}
 
-.actions {
+.brand-copy small {
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: #8c7d83;
+}
+
+/* =========================================
+   قائمة التنقل في المنتصف
+   ========================================= */
+.main-nav {
+    flex: 1;
     display: flex;
-    gap: 10px;
-    margin-top: 15px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
 }
 
-button {
-    background-color: #d63384;
+.main-nav a {
+    font-size: 17px;
+    font-weight: bold;
+    color: #796b72;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 10px 16px;
+    border: 1px solid #e8d9d7;
+    border-radius: 8px;
+    background-color: #fffdfb;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
     color: white;
-    border: none;
-    padding: 8px 15px;
+    background-color: #b47d87;
+    border-color: #b47d87;
+    box-shadow: 0 4px 14px rgba(180, 125, 135, 0.35);
+    transform: translateY(-2px);
+}
+
+.main-nav a.active {
+    color: #eeeaed;
+    background-color: #b47d87;
+    border-color: #b47d87;
+    box-shadow: 0 4px 12px rgba(180, 125, 135, 0.25);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* =========================================
+   محتوى صفحة السلة
+   ========================================= */
+.cart-page {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.cart-main-title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #311e29;
+    margin: 0 0 8px;
+}
+
+.cart-subtitle {
+    text-align: center;
+    font-size: 20px;
+    color: #59404f;
+    margin: 0 0 28px;
+}
+
+.cart-box {
+    background-color: #fff8f2;
+    border: 1.5px solid #e6c7c2;
+    border-radius: 6px;
+    padding: 26px 28px;
+}
+
+.cart-section-title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #311e29;
+    margin: 0 0 18px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid #e6c7c2;
+}
+
+#cart-items-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.cart-summary {
+    border-top: 1.5px solid #e6c7c2;
+    padding-top: 18px;
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #311e29;
+    margin-bottom: 20px;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.clear-cart-btn {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px 18px;
+    font-family: Amiri, serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #291722;
+    background-color: #f082c4;
+    border: 1.5px solid #e6c7c2;
     border-radius: 6px;
     cursor: pointer;
 }
 
-select {
-    padding: 8px;
+.clear-cart-btn:hover {
+    background-color: #ffd6e5;
+    border-color: #d98aa3;
+    box-shadow: 0 0 12px 3px rgba(217, 138, 163, 0.8);
+}
+
+.checkout-link-btn {
+    flex: 1.4;
+    min-width: 200px;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-family: Amiri, serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #311e29;
+    background-color: #fff8f2;
+    border: 1.5px solid #d98aa3;
     border-radius: 6px;
-    border: 1px solid #ccc;
+}
+
+.checkout-link-btn:hover {
+    background-color: #ffd6e5;
+    box-shadow: 0 0 12px 3px rgba(217, 138, 163, 0.6);
+}
+
+/* الفوتر */
+.cart-footer {
+    text-align: center;
+    padding: 20px;
+    color: #311e29;
+    font-size: 16px;
+}
+
+.cart-footer p {
+    margin: 4px 0;
+}
+
+/* التجاوب */
+@media (max-width: 640px) {
+    .site-header {
+        height: auto;
+        min-height: 68px;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+        padding: 7px 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cart-main-title {
+        font-size: 36px;
+    }
+
+    .cart-box {
+        padding: 18px 14px;
+    }
+
+    .total-box {
+        font-size: 20px;
+    }
 }
