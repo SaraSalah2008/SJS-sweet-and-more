@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تثبيت الطلب - SJS Sweet & More</title>
+    <link rel="stylesheet" href="fixed.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="big">SJS</span>
+            <span class="small">
+                <strong>Sweet<i>&</i>More</strong>
+                <small>HANDMADE</small>
+            </span>
+        </div>
+
+        <a href="index.html" class="home">الصفحة الرئيسية</a>
+    </header>
+
+    <main class="checkout-page">
+        <h1>تثبيت الطلب</h1>
+
+        <form id="checkout-form" class="checkout-layout">
+
+            <!-- اليمين تفاصيل الطلب و العنوان -->
+            <div class="details-box">
+                <div class="field-row">
+                    <label for="fullname">الاسم الكامل:</label>
+                    <input type="text" id="fullname" required>
+                </div>
+
+                <div class="field-row">
+                    <label for="phone">رقم الهاتف:</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <h2 class="section-subtitle">العنوان</h2>
+
+                <div class="field-row">
+                    <label for="city">المدينة:</label>
+                    <input type="text" id="city" required>
+                </div>
+
+                <div class="field-row">
+                    <label for="location-desc">وصف المكان:</label>
+                    <textarea id="location-desc" rows="3" required></textarea>
+                </div>
+            </div>
+
+            <!--اليسار الحساب مع التوصيل ة تاكيد الطلب-->
+            <div class="summary-box">
+                <h2 class="summary-title">ملخص الحساب</h2>
+
+                <div class="summary-row">
+                    <span>قيمة الطلب:</span>
+                    <span id="subtotal">0 ₪</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>رسوم التوصيل:</span>
+                    <span id="delivery">20 ₪</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-row total-row">
+                    <span>المجموع الكلي:</span>
+                    <span id="grand-total">20 ₪</span>
+                </div>
+
+                <button type="submit" class="confirm-btn">تأكيد الطلب</button>
+            </div>
+
+        </form>
+    </main>
+
+<script src="fixed.js"></script>
+
+</body>
+</html>
