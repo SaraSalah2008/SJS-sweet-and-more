@@ -1,0 +1,76 @@
+body{margin: 0; background-color: #4a3525;}
+.top{background-color: #4a3525; color:#faf6f0;text-align: center; padding:0.5rem 1rem;}
+.top p {font-size: 1.2rem; margin: 0;}
+.mid{display: flex; align-items: center;justify-content: space-between;background-color:#faf6f0;padding: 1rem 1.5rem;}
+.menu,.cart{background: none;border: none;font-size: 1.5rem;color:#4a3525 ;}
+
+/*اللوجو من جيميني*/
+.logo {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 0.45rem;
+  row-gap: 0.05rem;
+  color: #4a3525;
+}
+
+.logo-icon {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a3525;
+}
+
+.logo-icon svg {
+  width: 3rem;
+  height:2.5rem;
+}
+
+.logo-big {
+  grid-column: 2;
+  grid-row: 1;
+  font-family: 'Snell Roundhand', 'Alex Brush', 'Brush Script MT', cursive;
+  font-size: 4rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #4a3525;
+}
+
+.logo-small {
+  grid-column: 2;
+  grid-row: 2;
+  font-family: 'Snell Roundhand', 'Allura', 'Brush Script MT', cursive;
+  font-size: 1.8rem;
+  line-height: 1.1;
+  color: #4a3525;
+}
+/*نهاية اللوجو*/
+
+/*التعريف*/
+
+.p{color: #4a3525;text-align: center;font-size: 2rem;text-align: center;line-height: 3rem;}
+.p{background-color: #faf6f0;padding: 0.2rem 0.5rem; border-radius: 1.25rem;}
+.p{margin-top: 5rem;margin-right: 8rem;margin-left: 8rem;}
+
+
+/*فريق العمل*/
+h2{color: #4a3525;background-color: #faf6f0;border-radius: 0.15rem;text-align: center;}
+h2{margin: 5rem auto 0 ;font-size: 2rem;width: fit-content;padding: 0.5rem 0.7rem;}
+.team{display: flex; text-align: center;justify-content: center; gap: 1.5rem;}
+
+.member{font-size: 1.5rem;color: #4a3525;background-color: #faf6f0;border-radius: 0.12rem;}
+.member{padding: 0.8rem 1.5rem;margin-bottom: 4rem;margin-top: 2.3rem;}
+
+
+@media (max-width: 768px) {
+  .p {
+    margin-left: 1rem ;
+    margin-right: 1rem ;
+    font-size: 1.35rem ;
+    line-height: 2.2rem ;
+  }
+}
